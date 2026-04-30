@@ -230,5 +230,13 @@
     "formation": "",
     "example": "<div class=\"example-item\">Die <span class=\"hl gram\">Grundform</span> von \"ging\" ist \"gehen\". (← gehen)</div><div class=\"example-item\">Die <span class=\"hl gram\">Grundform</span> von \"größer\" ist \"groß\". (← groß)</div><div class=\"example-item\">Die <span class=\"hl gram\">Grundform</span> von \"Bücher\" ist \"Buch\". (← das Buch)</div>",
     "note": "For nouns, the Grundform is nominative singular; for verbs, the Infinitiv; for adjectives, the Positiv."
+  },
+  {
+    "term": "Unflektiertes Adjektiv",
+    "category": "Deklination",
+    "definition": "An adjective that never takes endings. It stays the same regardless of case, gender, or number.",
+    "formation": "Typically foreign-origin colour words ending in -a or borrowed from other languages.",
+    "example": "<div class=\"example-item\">ein <span class=\"hl gram\">lila</span> Kleid (not: *lilaes Kleid)</div><div class=\"example-item\">die <span class=\"hl gram\">rosa</span> Blumen (not: *rosaen Blumen)</div><div class=\"example-item\">ein <span class=\"hl gram\">orange</span> Hemd (not: *oranges Hemd)</div>",
+    "note": "Common examples: lila, rosa, orange, prima, beige. In colloquial speech you may hear inflected forms (lilanes Kleid), but they are non-standard."
   }
 ]

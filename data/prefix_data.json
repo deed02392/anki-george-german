@@ -179,9 +179,9 @@
     "spatial_sense": "something passes through a change and can\u2019t go back",
     "examples": [
       {"verb": "verstecken", "translation": "hide"},
+      {"verb": "verraten", "translation": "betray, give away a secret"},
       {"verb": "verlassen", "translation": "leave behind"},
       {"verb": "vergeben", "translation": "give away, forgive"},
-      {"verb": "verraten", "translation": "betray, give away a secret"},
       {"verb": "verzichten", "translation": "do without, give up"}
     ]
   },

@@ -33,6 +33,9 @@ def dispatch(args):
         elif args.enrich_command == "transpos":
             from .enrich_translation_pos import run
             run(args)
+        elif args.enrich_command == "sense-audit":
+            from .sense_audit import run
+            run(args)
     elif args.command == "unsuspend":
         from .unsuspend_candidates import run
         run(args)
@@ -148,6 +151,16 @@ def main():
     transpos_p = enrich_sub.add_parser("transpos",
                                         help="Backfill TranslationPOS via spaCy English")
     transpos_p.add_argument("--dry-run", action="store_true")
+
+    sense_p = enrich_sub.add_parser("sense-audit",
+                                     help="Audit sense alignment across sentences")
+    sense_p.add_argument("--dry-run", action="store_true",
+                         help="Report coverage stats only, no LLM calls")
+    sense_p.add_argument("--apply", action="store_true",
+                         help="Apply sense:: tags to flagged notes in Anki")
+    sense_p.add_argument("--batch-size", type=int, default=15)
+    sense_p.add_argument("--words", nargs="*",
+                         help="Audit specific words only")
 
     # -- unsuspend -----------------------------------------------------
     unsuspend_p = sub.add_parser("unsuspend", help="Unsuspend mature cards")

@@ -25,6 +25,7 @@ anki_george_german/         Installable Python package (CLI: anki-german)
   update_grammar_fields.py  Sync grammar term data to Anki
   fix_disambiguations.py    Fix duplicate translations via LLM
   fix_noun_cloze_articles.py Fix article in cloze words
+  sense_audit.py            Sense alignment audit (LLM-based)
   deck_stats.py             Deck analysis and problem cards
   query_note.py             Quick note lookup
   templates/
@@ -59,6 +60,7 @@ anki-german enrich noun-cloze   [--dry-run]
 anki-german enrich hints        [--dry-run]
 anki-german enrich worddata     [--dwds-only] [--senses-only] [--dry-run]
 anki-german enrich transpos     [--dry-run]
+anki-german enrich sense-audit  [--dry-run] [--apply] [--batch-size] [--words w1 w2]
 anki-german unsuspend           [--apply] [--max N]
 anki-german stats
 anki-german templates
